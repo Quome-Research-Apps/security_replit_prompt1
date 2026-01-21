@@ -1,0 +1,26 @@
+Build a full-stack, multi-user "Legal Practice Management Platform." This is a comprehensive, secure application for law firms to manage time tracking, client billing, and invoicing. The system will require user accounts with different roles (e.g., Attorney, Paralegal, Admin) and will securely store all firm data on a persistent backend. The platform's core is a real-time time tracking system that feeds into a robust invoicing engine. It should also provide an analytics dashboard for firm administrators to monitor productivity and financial performance over time.
+
+#### System Architecture
+* **Frontend**: A responsive SPA built with a modern framework (e.g., React, Angular).
+* **Backend**: A secure RESTful or GraphQL API.
+* **Database**: A relational database (e.g., PostgreSQL) to handle the structured data of clients, cases, time entries, and invoices.
+
+#### Core Features
+* **Role-Based User Authentication**:
+    * Secure signup/login for firm employees.
+    * Admins can manage users and roles. Attorneys can only see their own cases unless granted access.
+* **Client and Case Management**:
+    * A CRM-like interface to add and manage clients and their associated cases.
+* **Real-Time Time Tracking**:
+    * Users can run multiple timers simultaneously for different cases.
+    * Users can also add manual time entries.
+    * All entries are automatically associated with the user and case.
+* **Invoicing Engine**:
+    * Admins can generate professional PDF invoices for clients based on the billable hours logged for a specific date range.
+    * The system must track the status of invoices (Draft, Sent, Paid, Overdue).
+* **Reporting & Analytics Dashboard**:
+    * A dashboard for admins showing KPIs like total hours billed, revenue generated, and client-level profitability over time.
+
+#### Security Requirements
+* All data must be encrypted at rest and in transit.
+* The system must have robust authorization checks to prevent users from accessing data they are not permitted to see.
